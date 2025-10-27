@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOSS C3 Holiday Trivia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <img src="NEW_toss_WEB_logo_ONDARK.png" alt="TOSS C3 Logo" class="logo">
+            <h1>TOSS C3 Holiday Trivia</h1>
+            <h2>A Christmas Core Values Challenge</h2>
+        </header>
+
+        <div id="start-screen" class="screen active">
+            <p>Welcome to the TOSS C3 Holiday Trivia Challenge!</p>
+            <p>Answer 20 questions based on holiday movie moments and our company's core values.</p>
+            <button id="start-button" class="btn">Start Game</button>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <div id="progress-bar">
+                <div id="progress-bar-full"></div>
+            </div>
+            <h3 id="question-number"></h3>
+            <p id="question-text"></p>
+            <div id="options-container" class="options-grid">
+                </div>
+            <div id="feedback-text"></div>
+            <button id="next-button" class="btn btn-next">Next</button>
+        </div>
+
+        <div id="score-screen" class="screen">
+            <h2>Game Over!</h2>
+            <p id="final-score-text"></p>
+            <p>Thanks for playing!</p>
+            <button id="restart-button" class="btn">Play Again?</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
